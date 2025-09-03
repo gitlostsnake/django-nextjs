@@ -10,7 +10,7 @@ This repository provides a quick way to set up a Django project using Docker.
 ```bash
 cd /path/to/your/projects
 git clone https://github.com/gitlostsnake/docker-django.git
-cd docker-django
+cd django-nextjs
 ```
 
 ### 2. Run Docker
@@ -21,7 +21,7 @@ docker compose up --build
 ```
 
 ### - Then in a seperate terminal
-cd /path/to/your/projects/docker-django
+cd /path/to/your/projects/django-nextjs
 
 ### 3. Apply migrations
 Run database migrations inside the container:
@@ -64,7 +64,7 @@ Django is proxied to api so anything getting to api will go directly to django.
  older versions of python
  
     ```bash
-    cd /path/to/your/projects/THISProject/backend
+    cd /path/to/your/projects/django-nextjs/backend
     ```
 - Use Pyenv and set the local version of python to whatever is specified in the docker file.
     ```bash
@@ -86,8 +86,8 @@ Django is proxied to api so anything getting to api will go directly to django.
     ```    
     ```bash
     pipenv install
-    ```    
-  
+    ```
+
 From here you will be able to do things like python manage.py startapp APPNAME
 
 ## Notes

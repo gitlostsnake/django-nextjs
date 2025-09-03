@@ -1,7 +1,7 @@
 import './globals.css'
 import type { Metadata } from 'next'
 export const metadata: Metadata = {
-title: 'Dunamai — Software R&D',
+title: 'COMPANY NAME — Software R&D',
 description: 'Powering innovation through software R&D.'
 }
 export default function RootLayout({ children }: { children: React.ReactNode }) {
