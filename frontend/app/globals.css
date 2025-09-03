@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* optional base styles */
+:root { color-scheme: light dark; }
+html, body { min-height: 100%; }
