@@ -7,7 +7,7 @@ return (
 <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
 <a href="#" className="flex items-center gap-2">
 <div className="h-8 w-8 rounded-xl bg-gradient-to-br from-indigo-600 to-teal-500" />
-<span className="text-white text-lg font-semibold tracking-wide">Dunamai</span>
+<span className="text-white text-lg font-semibold tracking-wide">COMPANY Name</span>
 </a>
 <nav className="hidden md:flex items-center gap-6 text-slate-300">
 <a className="hover:text-white" href="#services">Services</a>

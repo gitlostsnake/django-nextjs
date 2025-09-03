@@ -10,10 +10,10 @@ return (
 </div>
 <div className="mx-auto max-w-6xl px-4 pt-20 pb-28">
 <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-white">
-Powering Innovation Through <span className="bg-gradient-to-r from-teal-300 to-indigo-300 bg-clip-text text-transparent">Software R&D</span>
+Django Docker NextJS <span className="bg-gradient-to-r from-teal-300 to-indigo-300 bg-clip-text text-transparent">Software Working Together</span>
 </h1>
 <p className="mt-4 max-w-2xl text-lg md:text-xl text-slate-300">
-Dunamai specialises in research-driven software development and contract delivery — from prototypes to scalable production systems.
+Served by nginx in the Doploy Folder
 </p>
 <div className="mt-8 flex flex-wrap items-center gap-3">
 <Button href="#contact">Start a Project →</Button>
