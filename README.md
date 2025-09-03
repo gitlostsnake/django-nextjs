@@ -35,7 +35,20 @@ Set up an admin account for your project:
 docker compose exec web python manage.py createsuperuser
 ```
 
+### 5. Collect static files
+This is for the django admin section
+```bash
+docker compose exec django python manage.py collectstatic --noinput
+```
+
 ---
+
+## Project ready to view
+Homepage - Visit http://localhost
+
+Django admin - Visit http://localhost/api/admin/ 
+
+Django is proxied to api so anything getting to api will go directly to django.
 
 ## Start Building
 
